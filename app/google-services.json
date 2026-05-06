@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "318228429270",
+    "firebase_url": "https://foodsaver-d01fd-default-rtdb.firebaseio.com",
+    "project_id": "foodsaver-d01fd",
+    "storage_bucket": "foodsaver-d01fd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318228429270:android:c2790323b988d46d9ecc77",
+        "android_client_info": {
+          "package_name": "com.example.foodsaver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0I-onyUDmdcPtFfKmTxamq2AbkI4JVcY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318228429270:android:e4bba118784f60829ecc77",
+        "android_client_info": {
+          "package_name": "com.example.foodseller"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0I-onyUDmdcPtFfKmTxamq2AbkI4JVcY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
